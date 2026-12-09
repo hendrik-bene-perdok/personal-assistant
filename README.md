@@ -19,6 +19,15 @@ cd personal-performance-assistant
 
 4. Select or invoke the **PPA** skill (the thin router) and describe what you want to do — set a goal, log progress, review your week, prioritize, plan, or reflect. The environment automatically loads `.agents/rules/ppa-core.md` (hard rules) and delegates to the right skill without requiring redundant agent files.
 
+## Quick Start & Handleiding (Gemini App — `@pa`)
+
+Voor gebruik in de **Google Gemini app** (web op `gemini.google.com` en de mobiele Gemini app) staat een geoptimaliseerde, geconsolideerde versie klaar in [`gemini-app/pa/`](gemini-app/pa/) inclusief een volledige Nederlandstalige installatiehandleiding in [`gemini-app/README.md`](gemini-app/README.md):
+
+1. **Google Drive inrichten**: Maak een map `PA Workspace` op Google Drive met `focus.md`, `profiel.md`, `act-profile.md` en `logboek/YYYY-MM-logboek.md` (basistemplates staan in [`gemini-app/README.md`](gemini-app/README.md)).
+2. **Gekoppelde apps activeren**: Zet op `gemini.google.com` onder *Instellingen -> Gekoppelde apps* toegang tot **Google Workspace / Google Drive** (en optioneel Google Agenda) aan.
+3. **Skill-map uploaden**: Ga op `gemini.google.com` naar *Aanpassen (Customize) -> Skills -> Maken -> Uploaden*, upload de volledige map **`gemini-app/pa`** (de mapnaam `pa` matcht `name: pa` in `SKILL.md`) en koppel je Google Drive-bestanden aan de skill.
+4. **Gebruiken op web & mobiel**: Roep de assistent in elk gesprek aan met **`@pa`** (bijvoorbeeld `@pa`, `@pa dagstart`, `@pa reframe`, `@pa feedback`, `@pa doel`, `@pa prioriteren`, `@pa logboek` of `@pa review`). Alle Google Drive CRUD-acties lopen via de verplichte Write Gate.
+
 ## Architecture
 
 PPA uses a **thin router, rich skill** design consolidated under `.agents/`:
